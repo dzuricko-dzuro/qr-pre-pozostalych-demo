@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Jozef Kováč – spomienka</title>
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="watermark">FIKTÍVNY PROFIL • DEMO</div>
+<div class="shell"><article class="card">
+<header><div class="eyebrow">Spomienka na život</div><h1>Jozef Kováč</h1>
+<div class="dates">12. 4. 1942 – 8. 9. 2021</div><div class="subtitle">Strojár, konštruktér, manžel, otec a starý otec</div></header>
+<div class="portrait-wrap"><div class="portrait-frame"><img src="../../assets/jozef_card.jpg" alt=""></div></div>
+<main>
+<p class="lead">Jozef prežil väčšinu svojho pracovného života medzi výkresmi, sústruhmi a vôňou obrábaného kovu. Postupne sa vypracoval od sústružníka až ku konštrukcii výrobných zariadení.</p>
+<div class="quote">„Pokazenú vec netreba hneď vyhodiť. Najprv treba pochopiť, prečo prestala fungovať.“</div>
+
+        <section>
+          <h2>Človek, ktorý rád hľadal riešenia</h2>
+          <p>Počas kariéry sa podieľal na návrhu viacerých výrobných prípravkov a jednoduchých mechanizmov, ktoré kolegom uľahčovali každodennú prácu.</p>
+          <figure>
+            <img src="../../assets/jozef_card.jpg" alt="">
+            <div class="caption">Spomienky z dielne • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Bol známy tým, že veľa nerozprával, ale keď bolo treba pomôcť, vždy bol pripravený.</p>
+        </section>
+        <div class="rule"><span>◆</span></div>
+        
+        <section>
+          <h2>Rodina a dielňa</h2>
+          <p>S manželkou Annou vychovali dve deti a neskôr sa tešil zo štyroch vnúčat.</p>
+          <figure>
+            <img src="../../assets/jozef_card.jpg" alt="">
+            <div class="caption">Rodina a remeslo • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Jeho malá domáca dielňa bola miestom, kde vznikalo takmer všetko – od opravených bicyklov až po hračky pre vnúčatá.</p>
+        </section>
+        
+        
+<div class="demo-note">Tento profil je úplne fiktívny a bol vytvorený výhradne ako ukážka projektu „QR pre pozostalých“. Meno, životopis aj fotografie nepredstavujú skutočnú osobu.</div>
+<button class="share" onclick="sharePage()">Zdieľať spomienku</button>
+</main>
+<footer>Demo V0.3 • QR pre pozostalých</footer>
+</article></div>
+<script>
+async function sharePage(){
+ if(navigator.share){try{await navigator.share({title:document.title,text:"Spomienkový profil",url:location.href})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);alert("Odkaz bol skopírovaný.")}catch(e){}}
+}
+</script>
+</body></html>

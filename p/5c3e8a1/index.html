@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Elena Horváthová – spomienka</title>
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="watermark">FIKTÍVNY PROFIL • DEMO</div>
+<div class="shell"><article class="card">
+<header><div class="eyebrow">Spomienka na život</div><h1>Elena Horváthová</h1>
+<div class="dates">9. 8. 1946 – 21. 5. 2023</div><div class="subtitle">Zdravotná sestra</div></header>
+<div class="portrait-wrap"><div class="portrait-frame"><img src="../../assets/maria_card.jpg" alt=""></div></div>
+<main>
+<p class="lead">Elena pracovala takmer celý svoj profesijný život ako zdravotná sestra. Kolegovia si ju pamätali ako človeka, ktorý dokázal zachovať pokoj aj v situáciách, keď ho ostatní strácali.</p>
+<div class="quote">„Keď môžeš niekomu pomôcť, urob to.“</div>
+
+        <section>
+          <h2>Povolanie, ktoré nekončilo pracovnou zmenou</h2>
+          <p>Pomáhať ľuďom pre ňu nebolo iba zamestnaním. Aj mimo nemocnice sa na ňu obracali susedia a známi, keď potrebovali radu alebo pomoc.</p>
+          <figure>
+            <img src="../../assets/maria_card.jpg" alt="">
+            <div class="caption">Roky služby • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Nikdy o svojej práci veľa nerozprávala. Považovala ju jednoducho za niečo, čo treba robiť dobre.</p>
+        </section>
+        <div class="rule"><span>◆</span></div>
+        
+        <section>
+          <h2>To najdôležitejšie</h2>
+          <p>Napriek náročnej práci bola pre Elenu vždy najdôležitejšia rodina.</p>
+          <figure>
+            <img src="../../assets/maria_card.jpg" alt="">
+            <div class="caption">Rodina • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Jej deti na ňu spomínajú ako na človeka, ktorý prinášal pokoj, keď ho bolo najviac treba.</p>
+        </section>
+        
+        
+<div class="demo-note">Tento profil je úplne fiktívny a bol vytvorený výhradne ako ukážka projektu „QR pre pozostalých“. Meno, životopis aj fotografie nepredstavujú skutočnú osobu.</div>
+<button class="share" onclick="sharePage()">Zdieľať spomienku</button>
+</main>
+<footer>Demo V0.3 • QR pre pozostalých</footer>
+</article></div>
+<script>
+async function sharePage(){
+ if(navigator.share){try{await navigator.share({title:document.title,text:"Spomienkový profil",url:location.href})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);alert("Odkaz bol skopírovaný.")}catch(e){}}
+}
+</script>
+</body></html>

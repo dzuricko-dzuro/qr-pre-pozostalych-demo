@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Viktor Šimek – spomienka</title>
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="watermark">FIKTÍVNY PROFIL • DEMO</div>
+<div class="shell"><article class="card">
+<header><div class="eyebrow">Spomienka na život</div><h1>Viktor Šimek</h1>
+<div class="dates">17. 1. 1955 – 2. 7. 2019</div><div class="subtitle">Bežec, tréner a športový nadšenec</div></header>
+<div class="portrait-wrap"><div class="portrait-frame"><img src="../../assets/stefan_card.jpg" alt=""></div></div>
+<main>
+<p class="lead">Viktor začal behať ako šestnásťročný. Spočiatku preto, že chcel byť rýchlejší než jeho kamaráti. Neskôr sa beh stal súčasťou celého jeho života.</p>
+<div class="quote">„Keď človek prestane pretekať s ostatnými, konečne si môže začať užívať cestu.“</div>
+
+        <section>
+          <h2>Od pretekania k trénovaniu</h2>
+          <p>Počas aktívnej športovej kariéry absolvoval množstvo domácich pretekov a niekoľko maratónov.</p>
+          <figure>
+            <img src="../../assets/stefan_card.jpg" alt="">
+            <div class="caption">Športové roky • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Keď prestal súťažiť, začal sa venovať mladým športovcom a viac ako dvadsať rokov pôsobil ako dobrovoľný tréner miestneho atletického oddielu.</p>
+        </section>
+        <div class="rule"><span>◆</span></div>
+        
+        <section>
+          <h2>Radosť z pohybu</h2>
+          <p>Medaily svojich zverencov považoval za cennejšie než tie vlastné.</p>
+          <figure>
+            <img src="../../assets/stefan_card.jpg" alt="">
+            <div class="caption">Tréner a mentor • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Ani vo vyššom veku neprestal behať. Len prestal sledovať čas.</p>
+        </section>
+        
+        
+<div class="demo-note">Tento profil je úplne fiktívny a bol vytvorený výhradne ako ukážka projektu „QR pre pozostalých“. Meno, životopis aj fotografie nepredstavujú skutočnú osobu.</div>
+<button class="share" onclick="sharePage()">Zdieľať spomienku</button>
+</main>
+<footer>Demo V0.3 • QR pre pozostalých</footer>
+</article></div>
+<script>
+async function sharePage(){
+ if(navigator.share){try{await navigator.share({title:document.title,text:"Spomienkový profil",url:location.href})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);alert("Odkaz bol skopírovaný.")}catch(e){}}
+}
+</script>
+</body></html>

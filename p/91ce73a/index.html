@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Mária Benková – spomienka</title>
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="watermark">FIKTÍVNY PROFIL • DEMO</div>
+<div class="shell"><article class="card">
+<header><div class="eyebrow">Spomienka na život</div><h1>Mária Benková</h1>
+<div class="dates">3. 11. 1938 – 17. 2. 2020</div><div class="subtitle">Učiteľka, mama a stará mama</div></header>
+<div class="portrait-wrap"><div class="portrait-frame"><img src="../../assets/maria_card.jpg" alt=""></div></div>
+<main>
+<p class="lead">Mária venovala viac ako štyridsať rokov svojho života deťom. Ako učiteľka na základnej škole učila niekoľko generácií žiakov čítať, písať a objavovať svet.</p>
+<div class="quote">„Úlohou učiteľa nie je iba odovzdať vedomosti, ale pomôcť mladému človeku nájsť odvahu premýšľať samostatne.“</div>
+
+        <section>
+          <h2>Škola, ktorá zostala súčasťou jej života</h2>
+          <p>Aj po odchode do dôchodku ju na ulici pravidelne zastavovali bývalí žiaci. Niektorí už prichádzali so svojimi vlastnými deťmi.</p>
+          <figure>
+            <img src="../../assets/maria_card.jpg" alt="">
+            <div class="caption">Spomienky na školu • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Najväčšiu radosť jej robilo, keď sa dozvedela, kam ich život zaviedol.</p>
+        </section>
+        <div class="rule"><span>◆</span></div>
+        
+        <section>
+          <h2>Domov</h2>
+          <p>Vo voľnom čase mala rada svoju záhradu, knihy a dlhé nedeľné stretnutia celej rodiny pri jednom stole.</p>
+          <figure>
+            <img src="../../assets/maria_card.jpg" alt="">
+            <div class="caption">Rodina a pokoj domova • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Zanechala po sebe rodinu, množstvo spomienok a stovky ľudí, ktorým bola na začiatku ich cesty učiteľkou.</p>
+        </section>
+        
+        
+<div class="demo-note">Tento profil je úplne fiktívny a bol vytvorený výhradne ako ukážka projektu „QR pre pozostalých“. Meno, životopis aj fotografie nepredstavujú skutočnú osobu.</div>
+<button class="share" onclick="sharePage()">Zdieľať spomienku</button>
+</main>
+<footer>Demo V0.3 • QR pre pozostalých</footer>
+</article></div>
+<script>
+async function sharePage(){
+ if(navigator.share){try{await navigator.share({title:document.title,text:"Spomienkový profil",url:location.href})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);alert("Odkaz bol skopírovaný.")}catch(e){}}
+}
+</script>
+</body></html>

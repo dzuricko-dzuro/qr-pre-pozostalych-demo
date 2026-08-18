@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>František a Anna Polákovci – spomienka</title>
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="watermark">FIKTÍVNY PROFIL • DEMO</div>
+<div class="shell"><article class="card">
+<header><div class="eyebrow">Spomienka na život</div><h1>František a Anna Polákovci</h1>
+<div class="dates">František: 1936 – 2014 • Anna: 1939 – 2022</div><div class="subtitle">Spoločný príbeh jedného života</div></header>
+<div class="portrait-wrap"><div class="portrait-frame"><img src="../../assets/par_card.jpg" alt=""></div></div>
+<main>
+<p class="lead">František a Anna sa stretli na miestnej tanečnej zábave na jar roku 1958. O tri roky neskôr sa vzali a zostali spolu viac ako päťdesiat rokov.</p>
+<div class="quote">„Nevydržali sme spolu. Žili sme spolu.“</div>
+
+        <section>
+          <h2>Dom, ktorý budovali spolu</h2>
+          <p>Začínali prakticky od nuly. Postupne postavili dom, založili záhradu a vychovali tri deti.</p>
+          <figure>
+            <img src="../../assets/par_card.jpg" alt="">
+            <div class="caption">Spoločný život • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Ich dom bol miestom, kde sa počas sviatkov stretávala celá rodina.</p>
+        </section>
+        <div class="rule"><span>◆</span></div>
+        
+        <section>
+          <h2>Päťdesiat rokov</h2>
+          <p>František pracoval ako elektrikár. Anna sa starala o rodinu a neskôr pracovala v miestnej knižnici.</p>
+          <figure>
+            <img src="../../assets/par_card.jpg" alt="">
+            <div class="caption">Rodina a spoločné roky • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Neskôr k jednému stolu pribúdali partneri detí, vnúčatá a napokon aj pravnúčatá.</p>
+        </section>
+        
+        
+<div class="demo-note">Tento profil je úplne fiktívny a bol vytvorený výhradne ako ukážka projektu „QR pre pozostalých“. Meno, životopis aj fotografie nepredstavujú skutočnú osobu.</div>
+<button class="share" onclick="sharePage()">Zdieľať spomienku</button>
+</main>
+<footer>Demo V0.3 • QR pre pozostalých</footer>
+</article></div>
+<script>
+async function sharePage(){
+ if(navigator.share){try{await navigator.share({title:document.title,text:"Spomienkový profil",url:location.href})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);alert("Odkaz bol skopírovaný.")}catch(e){}}
+}
+</script>
+</body></html>

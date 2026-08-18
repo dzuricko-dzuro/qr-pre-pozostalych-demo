@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Andrej Varga – spomienka</title>
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="watermark">FIKTÍVNY PROFIL • DEMO</div>
+<div class="shell"><article class="card">
+<header><div class="eyebrow">Spomienka na život</div><h1>Andrej Varga</h1>
+<div class="dates">28. 6. 1951 – 14. 10. 2018</div><div class="subtitle">Horolezec, turista a milovník hôr</div></header>
+<div class="portrait-wrap"><div class="portrait-frame"><img src="../../assets/andrej_portrait.jpg" alt=""></div></div>
+<main>
+<p class="lead">Hory boli Andrejovou celoživotnou vášňou. Ako mladý začínal vo Vysokých Tatrách a postupne navštívil pohoria po celej Európe.</p>
+<div class="quote">„Človek nevystupuje na vrchol preto, aby bol vyššie než ostatní, ale preto, aby na chvíľu videl svet z inej perspektívy.“</div>
+
+        <section>
+          <h2>Výprava do Himalájí</h2>
+          <p>V roku 1987 sa zúčastnil svojej najväčšej expedície – výpravy do Himalájí. Výprava sa pre nepriaznivé počasie nedostala na plánovaný hlavný vrchol.</p>
+          <figure>
+            <img src="../../assets/andrej_himalaya.jpg" alt="">
+            <div class="caption">Himaláje, 1987 • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Andrej neskôr hovorieval, že práve táto cesta ho naučila, že návrat domov je dôležitejší než dosiahnutie vrcholu.</p>
+        </section>
+        <div class="rule"><span>◆</span></div>
+        
+        <section>
+          <h2>Návraty do Tatier</h2>
+          <p>Po návrate sa naďalej venoval horolezectvu a pomáhal mladším členom miestneho turistického klubu.</p>
+          <figure>
+            <img src="../../assets/andrej_tatry.jpg" alt="">
+            <div class="caption">Vysoké Tatry • ilustračná fotografia pre demo profil</div>
+          </figure>
+          <p>Do hôr chodil až do vysokého veku. Keď už nemohol liezť, zostali mu turistické chodníky a jeho obľúbené tatranské doliny.</p>
+        </section>
+        
+        
+<div class="demo-note">Tento profil je úplne fiktívny a bol vytvorený výhradne ako ukážka projektu „QR pre pozostalých“. Meno, životopis aj fotografie nepredstavujú skutočnú osobu.</div>
+<button class="share" onclick="sharePage()">Zdieľať spomienku</button>
+</main>
+<footer>Demo V0.3 • QR pre pozostalých</footer>
+</article></div>
+<script>
+async function sharePage(){
+ if(navigator.share){try{await navigator.share({title:document.title,text:"Spomienkový profil",url:location.href})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);alert("Odkaz bol skopírovaný.")}catch(e){}}
+}
+</script>
+</body></html>
